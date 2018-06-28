@@ -10,5 +10,5 @@ The various files inside [trade][] folder has functions for different exchanges 
    + Having the _Minimum Worth_ filter is important too because when trading volume is extremely low, even **2%** of the trading volume might not be worth much.
 4. When a trade successfully goes through all filters, the data is added to a message object and is passed on to [message.js][] for the purpose of sending the alert.
 
-[trade.js]: https://github.com/uzillion/crypto-whale-watcher/blob/master/core/trade/
+[trade]: https://github.com/uzillion/crypto-whale-watcher/blob/master/core/trade/
 [message.js]: https://github.com/uzillion/crypto-whale-watcher/blob/master/core/message.js
