@@ -31,7 +31,7 @@ As seen from above, neither trades nor orders alone can be trusted for making in
 
 For example, only if the significantly larger buy volume gets converted into multiple big buy trades can we say with some confidence that the price is going to move upwards. On the other hand, if the larger buy volume does not result in successive large buy trades, and the buy volume disappears into thin air, it is safe to say that this increase in buy volume was a manipulative scheme of pump and dump. Optional reading about buy and sell walls [here][4].
 
-[trade.js]: https://github.com/uzillion/crypto-whale-watcher/blob/master/core/trade
-[wall.js]: https://github.com/uzillion/crypto-whale-watcher/blob/master/core/wall
+[trade]: https://github.com/uzillion/crypto-whale-watcher/blob/master/core/trade
+[wall]: https://github.com/uzillion/crypto-whale-watcher/blob/master/core/wall
 [2]: https://cryptocurrencyfacts.com/maker-vs-taker-cryptocurrency/
 [4]: https://smartoptions.io/read-buy-sell-walls-crypto/
