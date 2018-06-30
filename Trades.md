@@ -1,4 +1,4 @@
-The various files inside [trade][] folder has functions for different exchanges handling their respective stream data objects. Even though the format of these data objects varies from exchange to exchange, they each provide real-time trades happening on their platforms. After the respective data object is parsed, they each essentially go through the same steps.
+The various files inside [trades][] folder has functions for different exchanges handling their respective stream data objects. Even though the format of these data objects varies from exchange to exchange, they each provide real-time trades happening on their platforms. After the respective data object is parsed, they each essentially go through the same steps.
 
 1. Important data like the price, quantity, exchange, and the side of the trade are extracted.
 2. Each individual trade is checked if it exceeds the _Minimum Worth_ of the corresponding symbol.
@@ -10,5 +10,5 @@ The various files inside [trade][] folder has functions for different exchanges 
    + Having the _Minimum Worth_ filter is important too because when trading volume is extremely low, even **2%** of the trading volume might not be worth much.
 4. When a trade successfully goes through all filters, the data is added to a message object and is passed on to [message.js][] for the purpose of sending the alert.
 
-[trade]: https://github.com/uzillion/crypto-whale-watcher/blob/master/core/trade/
+[trades]: https://github.com/uzillion/crypto-whale-watcher/blob/master/core/trades/
 [message.js]: https://github.com/uzillion/crypto-whale-watcher/blob/master/core/message.js
