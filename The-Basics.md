@@ -11,7 +11,7 @@ For example, if the price of BTC has dropped significantly, and you start gettin
 
 However, it is extremely risky to make decisions purely based on trades. It is impossible to predict for how long will the buy-side (or sell-side) action hold, that is if it holds at all.
 
-The trade stream is handled by [trade.js][]. Read further about it [here][1].
+The trade stream is handled by files inside the [trade][] folder. Read further about it [here][1].
 
 ## 2. Maker Orders
 Every trade consists of 2 types of individuals &mdash; a maker and a taker. A maker is an individual who places the order in the market for display with a fixed price. The taker is the individual that agrees to the maker's price and usually covers the bid-ask spread (the gap between the bids and asks). The makers' orders appear on the order book and are used in the display of depth maps.
@@ -24,14 +24,14 @@ The motive of subscribing to the makers' orders is to evaluate which side&mdash;
 
 Like trades, making decisions purely on the basis of buy and sell volumes is foolish and can prove very dangerous. This is because it is very common for people to place fake buy and sell orders of huge quantities just to manipulate the market. These are called fake walls, and one should remain away from them.
 
-Maker orders and the order books are handled by [wall.js][]. More about it [here][3].
+Maker orders and the order books are handled by files inside the [wall][] folder. More about it [here][3].
 
 ## Conclusion
 As seen from above, neither trades nor orders alone can be trusted for making investment decisions. Rather, it is the combination of these 2 that can provide a valuable insight into which direction the market is heading towards.
 
 For example, only if the significantly larger buy volume gets converted into multiple big buy trades can we say with some confidence that the price is going to move upwards. On the other hand, if the larger buy volume does not result in successive large buy trades, and the buy volume disappears into thin air, it is safe to say that this increase in buy volume was a manipulative scheme of pump and dump. Optional reading about buy and sell walls [here][4].
 
-[trade.js]: https://github.com/uzillion/crypto-whale-watcher/blob/master/app_modules/trade.js
-[wall.js]: https://github.com/uzillion/crypto-whale-watcher/blob/master/app_modules/wall.js
+[trade.js]: https://github.com/uzillion/crypto-whale-watcher/blob/master/core/trade
+[wall.js]: https://github.com/uzillion/crypto-whale-watcher/blob/master/core/wall
 [2]: https://cryptocurrencyfacts.com/maker-vs-taker-cryptocurrency/
 [4]: https://smartoptions.io/read-buy-sell-walls-crypto/
