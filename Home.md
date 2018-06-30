@@ -1,4 +1,4 @@
-Welcome to the crypto-whale-watcher wiki!
+Welcome to the crypto-whale-watcher wiki! After reading "The Basics", it is recommended you have the corresponding code files opened alongside the wiki page you are reading.
 
 ## Table of Contents
 * [The Basics](https://github.com/uzillion/crypto-whale-watcher/wiki/The-Basics)
