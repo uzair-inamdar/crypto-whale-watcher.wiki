@@ -1,5 +1,5 @@
 
-Like trades, the orders in exchange's files inside the [wall][] folder each go through specific steps before being sent to the alerting system. The streams are in the form JSON, and hence are parsed before being sent through the filters. As order quantities at all price levels are not equally important and can cause unnecessary overhead, only the first 20-25 orders are compared on each side of bids and asks. The steps for "wall" functions are as follows:
+Like trades, the orders in exchange's files inside the [orders][] folder each go through specific steps before being sent to the alerting system. The streams are in the form JSON, and hence are parsed before being sent through the filters. As order quantities at all price levels are not equally important and can cause unnecessary overhead, only the first 20-25 orders are compared on each side of bids and asks. The steps for orders' functions are as follows:
 1. Depending on which exchange is being dealt with, an initial snapshot of the first 20-25 orders of the order-book is saved as an array of tuples sorted by price.
 2. Then the total quantity of each individual cryptocurrency for sell and buy orders for those 20-25 orders are stored separately.
 3. As the stream keeps sending new updated price level information almost every instant, it is the job of the function to update the order book. These are the general steps taken in maintaining the order book:
@@ -13,7 +13,7 @@ Like trades, the orders in exchange's files inside the [wall][] folder each go t
    1. If the worth of total sell quantity and total buy quantity are more than the minimum worth of that currency.
    2. If the difference between the number of price levels for buy and sell orders is no more than 3.
 5. If the above conditions are true, the volume ratio ("sb_ratio") is calculated by dividing the "sell_total" by "buy_total". This essentially tells how much bigger is the sell volume compared to the buy volume.
-6. If the ratio is greater the defined "sensitivity" value &mdash; that is at least how many times one side's volume needs to be greater than the other &mdash; the alert is sent to the user. (Note: To check if buy volume is greater than the sell volume, the reciprocal of the "sb_ratio" (1/sb_ratio) is compared to the "sensitivity" valus).
+6. If the ratio is greater the defined "sensitivity" value &mdash; that is at least how many times one side's volume needs to be greater than the other &mdash; the alert is sent to the user. (Note: To check if buy volume is greater than the sell volume, the reciprocal of the "sb_ratio" (1/sb_ratio) is compared to the "sensitivity" value).
 7. To prevent repeated volume alerts for the same currency when the alert has once already been sent, wall flags are made to use. If the volume alert has been sent, the wall flag for that currency is set to true. If at any time the volume ratio ("sb_ratio") falls below the sensitivity value, the wall flag is set to false, and another alert of the reduction of volume is also sent.
 
-[wall]: https://github.com/uzillion/crypto-whale-watcher/tree/master/core/wall
+[orders]: https://github.com/uzillion/crypto-whale-watcher/tree/master/core/orders
