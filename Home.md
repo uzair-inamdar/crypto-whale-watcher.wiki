@@ -3,5 +3,5 @@ Welcome to the crypto-whale-watcher wiki! After reading "The Basics", it is reco
 ## Table of Contents
 * [The Basics](https://github.com/uzillion/crypto-whale-watcher/wiki/The-Basics)
 * [Trades](https://github.com/uzillion/crypto-whale-watcher/wiki/Trades)
-* [Wall (Orders)](https://github.com/uzillion/crypto-whale-watcher/wiki/Wall-(Orders))
+* [Orders](https://github.com/uzillion/crypto-whale-watcher/wiki/Orders)
 * [Alerts](https://github.com/uzillion/crypto-whale-watcher/wiki/Alerts)
