@@ -16,4 +16,4 @@ Like trades, the orders in exchange's files inside the [orders][] folder each go
 6. If the ratio is greater the defined "sensitivity" value &mdash; that is at least how many times one side's volume needs to be greater than the other &mdash; the alert is sent to the user. (Note: To check if buy volume is greater than the sell volume, the reciprocal of the "sb_ratio" (1/sb_ratio) is compared to the "sensitivity" value).
 7. To prevent repeated volume alerts for the same currency when the alert has once already been sent, wall flags are made to use. If the volume alert has been sent, the wall flag for that currency is set to true. If at any time the volume ratio ("sb_ratio") falls below the sensitivity value, the wall flag is set to false, and another alert of the reduction of volume is also sent.
 
-[orders]: https://github.com/uzillion/crypto-whale-watcher/tree/master/core/orders
+[orders]: https://github.com/uzillion/crypto-whale-watcher/tree/master/lib/orders
