@@ -33,5 +33,7 @@ For example, only if the significantly larger buy volume gets converted into mul
 
 [trades]: https://github.com/uzillion/crypto-whale-watcher/blob/master/lib/trades
 [orders]: https://github.com/uzillion/crypto-whale-watcher/blob/master/lib/orders
+[1]: https://github.com/uzillion/crypto-whale-watcher/wiki/Trades
 [2]: https://cryptocurrencyfacts.com/maker-vs-taker-cryptocurrency/
+[3]: https://github.com/uzillion/crypto-whale-watcher/wiki/Orders
 [4]: https://smartoptions.io/read-buy-sell-walls-crypto/
