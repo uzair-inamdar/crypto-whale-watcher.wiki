@@ -22,7 +22,7 @@ In general, if the maker is on sell-side, and the taker is on the buy-side, it m
 
 The motive of subscribing to the makers' orders is to evaluate which side&mdash;buy or sell&mdash;is greater and more desperate, and then forecast which way the price is going to move. In our project, we do this by taking the ratio of the total quantity of a cryptocurrency being sold to being bought, and then depending on if the ratio is greater or lesser than one, alert the user of sell-side pressure or buy-side pressure respectively. 
 
-Like trades, making decisions purely on the basis of buy and sell volumes is foolish and can prove very dangerous. This is because it is very common for people to place fake buy and sell orders of huge quantities just to manipulate the market. These are called fake walls, and one should remain away from them.
+Like trades, making decisions purely on the basis of buy and sell volumes is foolish and can prove very dangerous. This is because it is very common for people to place fake buy and sell orders of huge quantities just to manipulate the market. These are called fake walls, and one should remain wary from them.
 
 Maker orders and the order books are handled by files inside the [orders][] folder. More about it [here][3].
 
